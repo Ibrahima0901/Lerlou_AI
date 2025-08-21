@@ -34,7 +34,7 @@ class FakeNewsDetectorInterface:
     def setup_agent(self):
         """Configuration de l'agent IA"""
         model_id = "meta-llama/Llama-3.3-70B-Instruct"
-        hf_token = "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" # A remplacer par ton token
+        hf_token = "token" # A remplacer par ton token
         
         custom_prompts = EMPTY_PROMPT_TEMPLATES.copy()
         

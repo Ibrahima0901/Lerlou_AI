@@ -129,7 +129,7 @@ tools = [
     SourceVerificationTool(),
     MLAnalysisTool(),
     DeepfakeDetectionTool(),
-    VideoDeepfakeDetectionTool(hf_token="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")
+    VideoDeepfakeDetectionTool(hf_token="token")#remplacer par votre token
 ]
 
 # ===============================
@@ -139,7 +139,7 @@ agent = CodeAgent(
     tools=tools,
     model=InferenceClientModel(
         model_id=model_id,
-        token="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"
+        token="token"
     ),
     max_steps=7,  # Augmenté pour permettre plus d'analyses
     verbosity_level=2,
