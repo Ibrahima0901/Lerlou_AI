@@ -1,0 +1,30 @@
+# --- Core Python ---
+asyncio
+requests
+beautifulsoup4
+numpy
+scikit-learn
+pytesseract
+Pillow
+gdown
+gradio
+smolagents
+pytesseract
+ opencv-python
+torch 
+torchvision
+# --- Telegram Bot ---
+python-telegram-bot==20.7
+
+# --- Transformers / NLP / Vision ---
+transformers
+torch
+sentence-transformers
+
+# --- Smolagents ---
+smolagents
+
+# --- Utilitaires ---
+aiohttp
+ddgs
+easyocr
