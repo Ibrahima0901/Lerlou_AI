@@ -54,7 +54,7 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
 # Lancer le bot
 # -----------------------------
 if __name__ == "__main__":
-    TELEGRAM_TOKEN = "8088204683:AAEtsqgY5TgiqDSfqOj3bc70RmdTBThxDAQ" 
+    TELEGRAM_TOKEN = "token" 
 
     app = ApplicationBuilder().token(TELEGRAM_TOKEN).build()
     app.add_handler(CommandHandler("start", start))
